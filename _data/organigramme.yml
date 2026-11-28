@@ -2,10 +2,19 @@
   members:
     - name: Alexandre Bart
       location: Courrendlin
-      role: Secrétaire
+      role: Président
     - name: Amélien Lovis
       location: Montsevelier
       role: Caissier
+    - name: Dorothée Lovis
+      location: Montsevelier
+      role: Secrétaire
+    - name: Stéphane Bart
+      location: Courrendlin
+      role: Responsable réseaux sociaux
+    - name: Christophe Berthold
+      location: Buix
+      role: Assesseur
 - name: Equipe de coaching
   members:
     - name: Alexandre Bart
