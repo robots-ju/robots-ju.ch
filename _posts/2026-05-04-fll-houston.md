@@ -12,7 +12,7 @@ Le jury international a particulièrement salué l’originalité du projet ains
 
 « Nous sommes très fiers d’avoir pu présenter notre projet devant des équipes du monde entier. C’était une expérience incroyable », confient les jeunes membres de Team Jura Junior.
 
-<img src="/media/houston-2026.jpg/">
+[![Photo équipe Houston](/media/posts/2026-05-04-houston-thumbnail.jpg)](/media/posts/2026-05-04-houston-full.jpg)<br>
 De gauche à droite : Dante Arellano, Kayis Buchwalder, Daniel Renaud, Tom Mathie
 
 « Cette récompense met en lumière le potentiel et l’enthousiasme des jeunes pour les sciences et la technologie. Elle valorise aussi le travail accompli au sein de Robots-JU », souligne Daniel Renaud, coach de l’équipe.
