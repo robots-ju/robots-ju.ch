@@ -2,7 +2,7 @@
 title: À propos
 layout: page
 permalink: /about
-banner_image: /media/banners/club-2023.jpg
+banner_image: /media/banners/club-narrow.jpg?v=2f659aaed518fbe029817cc34e40b57a
 banner_text: Programmeurs de robots depuis 2011
 ---
 

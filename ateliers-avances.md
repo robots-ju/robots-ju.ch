@@ -2,7 +2,7 @@
 title: Ateliers avancés
 layout: sidebar
 permalink: /ateliers-avances
-banner_image: /media/banners/programmation-robotique.jpg
+banner_image: /media/banners/drive-it.jpg?v=9ae8802f97e599d2bfa3316982a0d84e
 banner_text: Aller plus loin en robotique
 redirect_from:
   - /ateliers-prog

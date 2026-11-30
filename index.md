@@ -1,7 +1,7 @@
 ---
 title: Home
 layout: default
-banner_image: /media/banners/club-2023.jpg
+banner_image: /media/banners/club-home.jpg?v=deaae35e4f0f792bfbc912e38a246bce
 banner_text: Le club de robotique jurassien
 ---
 

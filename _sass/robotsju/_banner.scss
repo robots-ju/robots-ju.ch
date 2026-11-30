@@ -24,7 +24,7 @@ $banner-extended-height: 700px;
 
     &.banner-home {
         .banner-text {
-            background: rgba(black, 0.4);
+            background: none;
             padding-top: $banner-extended-height/2.3;
             text-shadow: 0 0 20px rgba(black, 0.95);
 
