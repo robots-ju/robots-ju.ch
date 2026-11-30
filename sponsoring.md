@@ -11,14 +11,14 @@ Consultez nos documents de présentation:
 <div class="row">
 <div class="col-md-6" markdown="1">
 
-[![Télécharger notre dossier de présentation](/media/dossier-presentation-thumbnail.jpg?v=202611){:class="pdf-thumbnail"}](https://cloud.robots-ju.ch/s/qtHFG677GnTiZfb)
+[![Télécharger notre dossier de présentation](/media/cloud-thumbnails/dossier-presentation.jpg?v=ae7792d2cddae7f19f0d698dfee7cc06){:class="pdf-thumbnail"}](https://cloud.robots-ju.ch/s/qtHFG677GnTiZfb)
 
 [<i class="fa fa-file"></i> Dossier de présentation (PDF)](https://cloud.robots-ju.ch/s/qtHFG677GnTiZfb)
 
 </div>
 <div class="col-md-6" markdown="1">
 
-[![Télécharger notre dossier de sponsoring](/media/dossier-sponsoring-thumbnail.jpg?v=202611){:class="pdf-thumbnail"}](https://cloud.robots-ju.ch/s/RYETsskjXmSiPg4)
+[![Télécharger notre dossier de sponsoring](/media/cloud-thumbnails/dossier-sponsoring.jpg?v=99620c9788c2675b241de10d06c88aa5){:class="pdf-thumbnail"}](https://cloud.robots-ju.ch/s/RYETsskjXmSiPg4)
 
 [<i class="fa fa-file"></i> Dossier de sponsoring (PDF)](https://cloud.robots-ju.ch/s/RYETsskjXmSiPg4)
 
